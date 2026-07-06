@@ -14,7 +14,7 @@ function Page() {
   const [students, setStudents] = useState([]);
   
   const fetchStudents = () =>
-    fetch("http://localhost:5000/api/students", {
+    fetch("https://school-backend-ncw9.onrender.com/api/students", {
       method: "GET",
       headers: {
         "Content-Type": "application/json",
@@ -56,7 +56,7 @@ function Page() {
         grade: parseInt(studentData.grade, 10) || 0,
       };
 
-      const response = await fetch("http://localhost:5000/api/create-student", {
+      const response = await fetch("https://school-backend-ncw9.onrender.com/api/create-student", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -94,7 +94,7 @@ function Page() {
 
   // Edit student function (example, you can modify as needed)
   const editStudent = async (studentId) => {
-    const response = await fetch(`http://localhost:5000/api/edit-student`, {
+    const response = await fetch(`https://school-backend-ncw9.onrender.com/api/edit-student`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",
@@ -114,7 +114,7 @@ function Page() {
 
   // delete student function (example, you can modify as needed)
   const deleteStudent = async (id) => {
-    const response = await fetch(`http://localhost:5000/api/delete-student`, {
+    const response = await fetch(`https://school-backend-ncw9.onrender.com/api/delete-student`, {
       method: "DELETE",
        headers: {
         "Content-Type": "application/json",
